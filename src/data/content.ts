@@ -38,8 +38,8 @@ export const translations = {
     "galleryNext": "Επόμενη φωτογραφία",
     "homeIntro": "Μεζεδοπωλείο στην Κνωσό, στη Λεωφόρο Κνωσού 180. Χειροποίητοι μεζέδες, κρητικά τυριά, κρασί και καλή παρέα, Δευτέρα έως Σάββατο 13:30 με 23:30. Για κρατήσεις, τηλεφωνήστε στο 2814 010900.",
     "galleryNote": "Οι φωτογραφίες είναι από τα πιάτα και τον χώρο μας. Το μενού αλλάζει με την εποχή, γι' αυτό κάποια πιάτα μπορεί να μην είναι πάντα διαθέσιμα. Τιμές θα βρείτε στο μενού, κρατήσεις στο 2814 010900.",
-    "contactNote": "Το τηλέφωνο είναι ο πιο γρήγορος τρόπος για κρατήσεις, take away και εκδηλώσεις. Είμαστε στη Λεωφόρο Κνωσού 180, Ηράκλειο 71306, ανοιχτά Δευτέρα έως Σάββατο 13:30 με 23:30, κλειστά την Κυριακή.",
-    "locationNote": "Βρισκόμαστε στη Λεωφόρο Κνωσού 180, Ηράκλειο 71306, λίγα λεπτά από το κέντρο της πόλης και το αεροδρόμιο. Πάρκινγκ στον δρόμο και στάση λεωφορείου κοντά. Για κρατήσεις, καλέστε στο 2814 010900.",
+    "contactNote": "Το τηλέφωνο είναι ο πιο γρήγορος τρόπος για κρατήσεις, take away και εκδηλώσεις. Είμαστε στη Λεωφόρο Κνωσού 180, Ηράκλειο 71409, ανοιχτά Δευτέρα έως Σάββατο 13:30 με 23:30, κλειστά την Κυριακή.",
+    "locationNote": "Βρισκόμαστε στη Λεωφόρο Κνωσού 180, Ηράκλειο 71409, λίγα λεπτά από το κέντρο της πόλης και το αεροδρόμιο. Πάρκινγκ στον δρόμο και στάση λεωφορείου κοντά. Για κρατήσεις, καλέστε στο 2814 010900.",
     "homeAboutTitle": "ΤΟ ΜΕΖΕΔΟΠΩΛΕΙΟ ΜΑΣ",
     "homeAboutP1": "Το Σουρωτύρι είναι ελληνικό εστιατόριο κοντά στο Ανάκτορο της Κνωσού, στο Ηράκλειο της Κρήτης. Η κουζίνα μας βασίζεται στη μεσογειακή διατροφή και όλα τα λαχανικά και τα κρέατα που χρησιμοποιούμε είναι φρέσκα και προσεκτικά επιλεγμένα, για να σας προσφέρουμε μια μοναδική, αξέχαστη γαστρονομική εμπειρία. Σας περιμένουμε στη Λεωφόρο Κνωσού 180, για μεσημεριανό ή βραδινό.",
     "homeAboutP2": "Το μενού αλλάζει με την εποχή. Θα βρεις σαλάτες, ορεκτικά για μοίρασμα, μαγειρευτά της κατσαρόλας και κρέατα στη σχάρα, μαζί με κρασιά, μπύρες, τσικουδιά και τσίπουρο. Δουλεύουμε Δευτέρα έως Σάββατο 13:30 με 23:30, δεχόμαστε κρατήσεις στο 2814 010900 και φιλοξενούμε παρέες και εκδηλώσεις έως 90 άτομα.",
@@ -50,7 +50,7 @@ export const translations = {
     "galleryExtraP1": "Στις φωτογραφίες θα δεις πιάτα που σερβίρουμε συχνά: κρητική σαλάτα με ντακάκια και ξινομυζήθρα, χειροποίητο τζατζίκι, ντολμαδάκια, τυροκροκέτες, κρέατα στη σχάρα και πιάτα της κατσαρόλας. Οι μερίδες είναι για μοίρασμα, όπως γίνεται στα μεζεδοπωλεία.",
     "galleryExtraP2": "Ο χώρος είναι απλός και ζεστός, με ξύλο, κίτρινο φως και μουσική σε νορμάλ ένταση, ώστε να μπορείς να μιλήσεις. Αν θέλεις να δεις τιμές ή να διαλέξεις πριν έρθεις, άνοιξε το μενού. Για κρατήσεις, τηλέφωνο 2814 010900.",
     "locationExtraTitle": "ΠΩΣ ΘΑ ΕΡΘΕΙΣ",
-    "locationExtraP1": "Είμαστε στη Λεωφόρο Κνωσού 180, Ηράκλειο 71306, στον δρόμο προς Κνωσό, λίγα λεπτά με το αυτοκίνητο από το κέντρο του Ηρακλείου και από το αεροδρόμιο. Το μαγαζί είναι στο ισόγειο, με εύκολη πρόσβαση από τον δρόμο.",
+    "locationExtraP1": "Είμαστε στη Λεωφόρο Κνωσού 180, Ηράκλειο 71409, στον δρόμο προς Κνωσό, λίγα λεπτά με το αυτοκίνητο από το κέντρο του Ηρακλείου και από το αεροδρόμιο. Το μαγαζί είναι στο ισόγειο, με εύκολη πρόσβαση από τον δρόμο.",
     "locationExtraP2": "Παρκάρεις στους γύρω δρόμους και υπάρχει στάση λεωφορείου κοντά. Αν έρχεσαι πρώτη φορά, άνοιξε τις οδηγίες πλοήγησης και το Google Maps θα σε φέρει στην πόρτα. Ανοιχτά Δευτέρα έως Σάββατο 13:30 με 23:30, Κυριακή κλειστά. Κρατήσεις στο 2814 010900."
   },
   "en": {
@@ -91,8 +91,8 @@ export const translations = {
     "galleryNext": "Next photo",
     "homeIntro": "A meze restaurant in Knossos, at 180 Knossos Avenue. Handmade mezedes, Cretan cheeses, wine and good company, Monday to Saturday 13:30 to 23:30. For reservations call 2814 010900.",
     "galleryNote": "These photos are from our plates and our room. The menu changes with the season, so some dishes may not always be available. Prices are on the menu, reservations on 2814 010900.",
-    "contactNote": "The phone is the fastest way to book a table, order take away or plan an event. We are at 180 Knossos Avenue, Heraklion 71306, open Monday to Saturday 13:30 to 23:30, closed on Sunday.",
-    "locationNote": "We are at 180 Knossos Avenue, Heraklion 71306, a few minutes from the city centre and the airport. Street parking and a bus stop nearby. For reservations call 2814 010900.",
+    "contactNote": "The phone is the fastest way to book a table, order take away or plan an event. We are at 180 Knossos Avenue, Heraklion 71409, open Monday to Saturday 13:30 to 23:30, closed on Sunday.",
+    "locationNote": "We are at 180 Knossos Avenue, Heraklion 71409, a few minutes from the city centre and the airport. Street parking and a bus stop nearby. For reservations call 2814 010900.",
     "homeAboutTitle": "OUR MEZE RESTAURANT",
     "homeAboutP1": "Souroturi is a Greek restaurant near the Palace of Knosos, in Heraklion Crete. Our cuisine is based on the Mediterranean diet and all the vegetables and meat we are using, are fresh and carefully chosen in order to provide you a unique, unforgettable culinary experience. We are waiting for you at Knosou Ave 180, either for lunch or dinner.",
     "homeAboutP2": "The menu changes with the season. You will find salads, starters to share, slow-cooked casseroles and grilled meats, along with wines, beers, tsikoudia and tsipouro. We are open Monday to Saturday 13:30 to 23:30, take reservations on 2814 010900 and host groups and events of up to 90 people.",
@@ -103,7 +103,7 @@ export const translations = {
     "galleryExtraP1": "In these photos you will see dishes we serve often: Cretan salad with dakos rusk and sour myzithra, handmade tzatziki, dolmades, cheese croquettes, grilled meats and casseroles. Portions are made for sharing, as in any meze restaurant.",
     "galleryExtraP2": "The room is simple and warm, with wood, yellow light and music at a level that lets you talk. If you want to see prices or pick before you come, open the menu. For reservations, call 2814 010900.",
     "locationExtraTitle": "HOW TO GET HERE",
-    "locationExtraP1": "We are at 180 Knossos Avenue, Heraklion 71306, on the road to Knossos, a few minutes by car from the centre of Heraklion and from the airport. The restaurant is on the ground floor with easy access from the street.",
+    "locationExtraP1": "We are at 180 Knossos Avenue, Heraklion 71409, on the road to Knossos, a few minutes by car from the centre of Heraklion and from the airport. The restaurant is on the ground floor with easy access from the street.",
     "locationExtraP2": "You can park in the surrounding streets and there is a bus stop nearby. If it is your first visit, open the directions and Google Maps will bring you to the door. Open Monday to Saturday 13:30 to 23:30, closed on Sunday. Reservations on 2814 010900."
   },
   "de": {
@@ -144,8 +144,8 @@ export const translations = {
     "galleryNext": "Nächstes Foto",
     "homeIntro": "Ein Mezedes-Lokal in Knossos, in der Knossos-Straße 180. Hausgemachte Mezedes, kretischer Käse, Wein und gute Gesellschaft, Montag bis Samstag 13:30 bis 23:30. Reservierungen unter 2814 010900.",
     "galleryNote": "Die Fotos zeigen unsere Teller und unser Lokal. Die Karte wechselt mit der Saison, daher sind manche Gerichte nicht immer verfügbar. Preise stehen auf der Karte, Reservierungen unter 2814 010900.",
-    "contactNote": "Telefonisch geht es am schnellsten: Tischreservierung, Take away oder Feier. Sie finden uns in der Knossos-Straße 180, Heraklion 71306, Montag bis Samstag 13:30 bis 23:30, sonntags geschlossen.",
-    "locationNote": "Wir sind in der Knossos-Straße 180, Heraklion 71306, wenige Minuten vom Zentrum und vom Flughafen. Parkplätze an der Straße und eine Bushaltestelle in der Nähe. Reservierungen unter 2814 010900.",
+    "contactNote": "Telefonisch geht es am schnellsten: Tischreservierung, Take away oder Feier. Sie finden uns in der Knossos-Straße 180, Heraklion 71409, Montag bis Samstag 13:30 bis 23:30, sonntags geschlossen.",
+    "locationNote": "Wir sind in der Knossos-Straße 180, Heraklion 71409, wenige Minuten vom Zentrum und vom Flughafen. Parkplätze an der Straße und eine Bushaltestelle in der Nähe. Reservierungen unter 2814 010900.",
     "homeAboutTitle": "UNSER MEZEDES-LOKAL",
     "homeAboutP1": "Souroturi ist ein griechisches Restaurant nahe dem Palast von Knossos in Heraklion, Kreta. Unsere Küche basiert auf der mediterranen Ernährung, und alle Gemüse und Fleischsorten, die wir verwenden, sind frisch und sorgfältig ausgewählt, um Ihnen ein einzigartiges, unvergessliches kulinarisches Erlebnis zu bieten. Wir erwarten Sie in der Knossos-Straße 180, zum Mittag- oder Abendessen.",
     "homeAboutP2": "Die Karte wechselt mit der Saison. Es gibt Salate, Vorspeisen zum Teilen, Schmorgerichte aus dem Topf und Fleisch vom Grill, dazu Weine, Biere, Tsikoudia und Tsipouro. Wir sind Montag bis Samstag von 13:30 bis 23:30 geöffnet, nehmen Reservierungen unter 2814 010900 an und bewirten Gruppen und Feiern bis 90 Personen.",
@@ -156,7 +156,7 @@ export const translations = {
     "galleryExtraP1": "Auf den Fotos sehen Sie Gerichte, die wir oft servieren: kretischer Salat mit Dakos und saurer Myzithra, hausgemachtes Tzatziki, Dolmades, Käsekroketten, Fleisch vom Grill und Gerichte aus dem Topf. Die Portionen sind zum Teilen gedacht, wie im Mezedes-Lokal üblich.",
     "galleryExtraP2": "Der Raum ist schlicht und warm, mit Holz, gelbem Licht und Musik in angenehmer Lautstärke, sodass man sich unterhalten kann. Wenn Sie Preise sehen oder vorher auswählen möchten, öffnen Sie die Karte. Reservierungen unter 2814 010900.",
     "locationExtraTitle": "SO FINDEN SIE UNS",
-    "locationExtraP1": "Wir sind in der Knossos-Straße 180, Heraklion 71306, an der Straße nach Knossos, wenige Minuten mit dem Auto vom Zentrum Heraklions und vom Flughafen. Das Lokal liegt im Erdgeschoss mit einfachem Zugang von der Straße.",
+    "locationExtraP1": "Wir sind in der Knossos-Straße 180, Heraklion 71409, an der Straße nach Knossos, wenige Minuten mit dem Auto vom Zentrum Heraklions und vom Flughafen. Das Lokal liegt im Erdgeschoss mit einfachem Zugang von der Straße.",
     "locationExtraP2": "Parkplätze finden Sie in den umliegenden Straßen, eine Bushaltestelle ist in der Nähe. Wenn Sie zum ersten Mal kommen, öffnen Sie die Wegbeschreibung, Google Maps bringt Sie bis zur Tür. Geöffnet Montag bis Samstag 13:30 bis 23:30, sonntags geschlossen. Reservierungen unter 2814 010900."
   },
   "it": {
@@ -197,8 +197,8 @@ export const translations = {
     "galleryNext": "Foto successiva",
     "homeIntro": "Un locale di mezedes a Cnosso, in Leoforos Knosou 180. Mezedes fatti in casa, formaggi cretesi, vino e buona compagnia, da lunedì a sabato dalle 13:30 alle 23:30. Per prenotare chiamate lo 2814 010900.",
     "galleryNote": "Le foto mostrano i nostri piatti e il nostro locale. Il menù cambia con la stagione, quindi alcuni piatti potrebbero non essere sempre disponibili. I prezzi sono nel menù, prenotazioni allo 2814 010900.",
-    "contactNote": "Il telefono è il modo più rapido per prenotare un tavolo, ordinare da asporto o organizzare una festa. Siamo in Leoforos Knosou 180, Heraklion 71306, aperti da lunedì a sabato 13:30-23:30, chiusi la domenica.",
-    "locationNote": "Siamo in Leoforos Knosou 180, Heraklion 71306, a pochi minuti dal centro e dall'aeroporto. Parcheggio su strada e fermata dell'autobus vicino. Per prenotare chiamate lo 2814 010900.",
+    "contactNote": "Il telefono è il modo più rapido per prenotare un tavolo, ordinare da asporto o organizzare una festa. Siamo in Leoforos Knosou 180, Heraklion 71409, aperti da lunedì a sabato 13:30-23:30, chiusi la domenica.",
+    "locationNote": "Siamo in Leoforos Knosou 180, Heraklion 71409, a pochi minuti dal centro e dall'aeroporto. Parcheggio su strada e fermata dell'autobus vicino. Per prenotare chiamate lo 2814 010900.",
     "homeAboutTitle": "IL NOSTRO LOCALE DI MEZEDES",
     "homeAboutP1": "Souroturi è un ristorante greco vicino al Palazzo di Cnosso, a Heraklion, Creta. La nostra cucina si basa sulla dieta mediterranea e tutte le verdure e le carni che usiamo sono fresche e scelte con cura, per offrirvi un'esperienza culinaria unica e indimenticabile. Vi aspettiamo in Leoforos Knosou 180, per pranzo o cena.",
     "homeAboutP2": "Il menù cambia con la stagione. Trovi insalate, antipasti da condividere, piatti al tegame e carne alla griglia, insieme a vini, birre, tsikoudia e tsipouro. Siamo aperti da lunedì a sabato dalle 13:30 alle 23:30, prendiamo prenotazioni allo 2814 010900 e ospitiamo gruppi e feste fino a 90 persone.",
@@ -209,7 +209,7 @@ export const translations = {
     "galleryExtraP1": "Nelle foto vedi piatti che serviamo spesso: insalata cretese con dakos e myzithra acida, tzatziki fatto in casa, dolmades, crocchette di formaggio, carne alla griglia e piatti al tegame. Le porzioni sono da condividere, come nei locali di mezedes.",
     "galleryExtraP2": "Il locale è semplice e caldo, con legno, luce gialla e musica a volume normale, così si può parlare. Se vuoi vedere i prezzi o scegliere prima di venire, apri il menù. Per prenotare, chiama lo 2814 010900.",
     "locationExtraTitle": "COME ARRIVARE",
-    "locationExtraP1": "Siamo in Leoforos Knosou 180, Heraklion 71306, sulla strada per Cnosso, a pochi minuti d'auto dal centro di Heraklion e dall'aeroporto. Il locale è al piano terra, con accesso facile dalla strada.",
+    "locationExtraP1": "Siamo in Leoforos Knosou 180, Heraklion 71409, sulla strada per Cnosso, a pochi minuti d'auto dal centro di Heraklion e dall'aeroporto. Il locale è al piano terra, con accesso facile dalla strada.",
     "locationExtraP2": "Si parcheggia nelle strade intorno e c'è una fermata dell'autobus vicino. Se è la prima volta, apri le indicazioni e Google Maps ti porta fino alla porta. Aperti da lunedì a sabato 13:30-23:30, chiusi la domenica. Prenotazioni allo 2814 010900."
   },
   "fr": {
@@ -250,8 +250,8 @@ export const translations = {
     "galleryNext": "Photo suivante",
     "homeIntro": "Un restaurant de mezés à Knossos, au 180 avenue Knossos. Mezés faits maison, fromages crétois, vin et bonne compagnie, du lundi au samedi de 13h30 à 23h30. Réservations au 2814 010900.",
     "galleryNote": "Ces photos montrent nos assiettes et notre salle. La carte change avec les saisons, certains plats peuvent donc manquer. Les prix sont sur la carte, réservations au 2814 010900.",
-    "contactNote": "Le téléphone est le moyen le plus rapide pour réserver, commander à emporter ou organiser une fête. Nous sommes au 180 avenue Knossos, Héraklion 71306, ouverts du lundi au samedi de 13h30 à 23h30, fermés le dimanche.",
-    "locationNote": "Nous sommes au 180 avenue Knossos, Héraklion 71306, à quelques minutes du centre et de l'aéroport. Stationnement dans la rue et arrêt de bus à proximité. Réservations au 2814 010900.",
+    "contactNote": "Le téléphone est le moyen le plus rapide pour réserver, commander à emporter ou organiser une fête. Nous sommes au 180 avenue Knossos, Héraklion 71409, ouverts du lundi au samedi de 13h30 à 23h30, fermés le dimanche.",
+    "locationNote": "Nous sommes au 180 avenue Knossos, Héraklion 71409, à quelques minutes du centre et de l'aéroport. Stationnement dans la rue et arrêt de bus à proximité. Réservations au 2814 010900.",
     "homeAboutTitle": "NOTRE RESTAURANT DE MEZÉS",
     "homeAboutP1": "Souroturi est un restaurant grec près du palais de Knossos, à Héraklion, en Crète. Notre cuisine repose sur le régime méditerranéen et tous les légumes et viandes que nous utilisons sont frais et soigneusement choisis, pour vous offrir une expérience culinaire unique et inoubliable. Nous vous attendons au 180 avenue Knossos, pour le déjeuner ou le dîner.",
     "homeAboutP2": "La carte change avec les saisons. Vous trouverez des salades, des entrées à partager, des plats mijotés et des viandes grillées, avec des vins, des bières, de la tsikoudia et du tsipouro. Nous sommes ouverts du lundi au samedi de 13h30 à 23h30, prenons les réservations au 2814 010900 et accueillons groupes et fêtes jusqu'à 90 personnes.",
@@ -262,7 +262,7 @@ export const translations = {
     "galleryExtraP1": "Sur les photos, vous verrez des plats que nous servons souvent : salade crétoise avec dakos et myzithra acide, tzatziki maison, dolmades, croquettes de fromage, viandes grillées et plats mijotés. Les portions sont à partager, comme dans un restaurant de mezés.",
     "galleryExtraP2": "La salle est simple et chaleureuse, avec du bois, une lumière jaune et de la musique à volume raisonnable pour pouvoir discuter. Si vous voulez voir les prix ou choisir avant de venir, ouvrez la carte. Réservations au 2814 010900.",
     "locationExtraTitle": "COMMENT VENIR",
-    "locationExtraP1": "Nous sommes au 180 avenue Knossos, Héraklion 71306, sur la route de Knossos, à quelques minutes en voiture du centre d'Héraklion et de l'aéroport. Le restaurant est au rez-de-chaussée, avec un accès facile depuis la rue.",
+    "locationExtraP1": "Nous sommes au 180 avenue Knossos, Héraklion 71409, sur la route de Knossos, à quelques minutes en voiture du centre d'Héraklion et de l'aéroport. Le restaurant est au rez-de-chaussée, avec un accès facile depuis la rue.",
     "locationExtraP2": "Vous pouvez vous garer dans les rues alentour et un arrêt de bus se trouve à proximité. Si c'est votre première visite, ouvrez l'itinéraire et Google Maps vous amènera jusqu'à la porte. Ouverts du lundi au samedi de 13h30 à 23h30, fermés le dimanche. Réservations au 2814 010900."
   }
 } as const;

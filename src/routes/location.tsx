@@ -7,7 +7,7 @@ import { ClockIcon, MapPinIcon, NavigationIcon, PhoneIcon, UtensilsIcon } from '
 import { breadcrumbSchema, jsonLd, siteOrigin } from '../lib/schema'
 
 const DIRECTIONS_HREF =
-  'https://www.google.com/maps/dir/?api=1&destination=%CE%9B%CE%B5%CF%89%CF%86%CF%8C%CF%81%CE%BF%CF%82%20%CE%9A%CE%BD%CF%89%CF%83%CE%BF%CF%8D%20180%2C%20%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF%2071306'
+  'https://www.google.com/maps/dir/?api=1&destination=%CE%9B%CE%B5%CF%89%CF%86%CF%8C%CF%81%CE%BF%CF%82%20%CE%9A%CE%BD%CF%89%CF%83%CE%BF%CF%8D%20180%2C%20%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF%2071409'
 
 export const Route = createFileRoute('/location')({
   head: () => ({
@@ -30,7 +30,7 @@ function LocationPage() {
       <div className="overflow-hidden rounded-2xl border border-[var(--yellow)]/30 shadow-[0_30px_80px_-40px_rgba(0,0,0,0.9)]">
         <iframe
           title={t.mapTitle}
-          src={`https://www.google.com/maps?q=%CE%9B%CE%B5%CF%89%CF%86%CF%8C%CF%81%CE%BF%CF%82%20%CE%9A%CE%BD%CF%89%CF%83%CE%BF%CF%8D%20180%2C%20%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF%2071306&output=embed&hl=${lang}`}
+          src={`https://www.google.com/maps?q=%CE%9B%CE%B5%CF%89%CF%86%CF%8C%CF%81%CE%BF%CF%82%20%CE%9A%CE%BD%CF%89%CF%83%CE%BF%CF%8D%20180%2C%20%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF%2071409&output=embed&hl=${lang}`}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           allowFullScreen

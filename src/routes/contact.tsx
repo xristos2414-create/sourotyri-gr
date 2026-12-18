@@ -7,7 +7,7 @@ import { ClockIcon, MapPinIcon, PhoneIcon } from '../components/souro/icons'
 import { breadcrumbSchema, jsonLd, siteOrigin } from '../lib/schema'
 
 const MAPS_HREF =
-  'https://www.google.com/maps/search/?api=1&query=%CE%9B%CE%B5%CF%89%CF%86%CF%8C%CF%81%CE%BF%CF%82%20%CE%9A%CE%BD%CF%89%CF%83%CE%BF%CF%8D%20180%2C%20%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF%2071306'
+  'https://www.google.com/maps/search/?api=1&query=%CE%9B%CE%B5%CF%89%CF%86%CF%8C%CF%81%CE%BF%CF%82%20%CE%9A%CE%BD%CF%89%CF%83%CE%BF%CF%8D%20180%2C%20%CE%97%CF%81%CE%AC%CE%BA%CE%BB%CE%B5%CE%B9%CE%BF%2071409'
 
 export const Route = createFileRoute('/contact')({
   head: () => ({
