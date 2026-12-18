@@ -2,7 +2,7 @@ import siteMetadata from '../metadata.json'
 import { canonicalUrl } from './canonical-url'
 
 export const SITE_ORIGIN = 'https://www.sourotyri.gr'
-export const SITE_NAME = 'ΣΟΥΡΟ…ΤΥΡΙ'
+export const SITE_NAME = 'Σουρωτύρι'
 export const SITE_LOGO = `${SITE_ORIGIN}/images/logo.webp`
 
 type PageEntry = {
@@ -37,10 +37,12 @@ export function pageHead(path: string) {
       { property: 'og:description', content: page.description },
       { property: 'og:url', content: url },
       { property: 'og:image', content: image },
+      { property: 'og:image:alt', content: 'Σουρωτύρι – Μεζεδοπωλείο Ηράκλειο' },
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: page.title },
       { name: 'twitter:description', content: page.description },
       { name: 'twitter:image', content: image },
+      { name: 'twitter:image:alt', content: 'Σουρωτύρι – Μεζεδοπωλείο Ηράκλειο' },
     ],
     links: [{ rel: 'canonical', href: url }],
   }
